@@ -1,0 +1,16 @@
+Timestamp,Source IP,Destination IP,Protocol,Source Port,Destination Port,TCP Flags,DNS Query
+2026-12-23 06:02:20,192.168.1.10,192.168.1.1,UDP,45000,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:21,192.168.1.10,192.168.1.1,UDP,45001,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:22,192.168.1.10,192.168.1.1,UDP,45002,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:23,192.168.1.10,192.168.1.1,UDP,45003,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:24,192.168.1.10,192.168.1.1,UDP,45004,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:25,192.168.1.10,192.168.1.1,UDP,45005,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:26,192.168.1.10,192.168.1.1,UDP,45006,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:27,192.168.1.10,192.168.1.1,UDP,45007,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:28,192.168.1.10,192.168.1.1,UDP,45008,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:29,192.168.1.10,192.168.1.1,UDP,45009,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:30,192.168.1.10,192.168.1.1,UDP,45010,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:31,192.168.1.10,192.168.1.1,UDP,45011,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:32,192.168.1.10,192.168.1.1,UDP,45012,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:33,192.168.1.10,192.168.1.1,UDP,45013,53,N/A,suspicious-test.example.com
+2026-12-23 06:02:34,192.168.1.10,192.168.1.1,UDP,45014,53,N/A,suspicious-test.example.com

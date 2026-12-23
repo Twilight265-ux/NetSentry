@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+
+# Local network capture data
+actual_packets.csv
+*.pcap
+*.pcapng
+
+# Generated security events
+alerts/security_events.jsonl
+# Generated monitoring data
+alerts/security_events.jsonl
+alerts/execution_report.json
+suricata_logs/
+zeek_logs/
